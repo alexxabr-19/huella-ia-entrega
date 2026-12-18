@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Huella IA | Asistente de mascotas</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="barra">
+        <a class="marca" href="index.html"><span class="logo" aria-hidden="true">🐾</span> Huella<span>IA</span></a>
+        <nav aria-label="Navegación principal">
+            <a href="index.html" aria-current="page">Asistente</a>
+            <a href="flujo.html">Flujo de interacción</a>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <section class="encabezado">
+            <div>
+                <h1>Cuida mejor a tu mascota</h1>
+                <p>Preguntas de cuidado básico para perros y gatos.</p>
+            </div>
+            <button type="button" class="boton secundario" id="nueva">Nueva conversación</button>
+        </section>
+
+        <aside class="limites">
+            <strong>Antes de consultar</strong>
+            <p>Huella IA es una maqueta de orientación general. No diagnostica enfermedades, recomienda medicamentos ni reemplaza a un veterinario. No compartas datos personales.</p>
+        </aside>
+
+        <div class="distribucion">
+            <section class="chat" aria-label="Conversación">
+                <div class="chat-cabecera">
+                    <div class="identidad">
+                        <span class="avatar" aria-hidden="true">🐾</span>
+                        <div><strong>Huella IA</strong><small>Demostración con respuestas predefinidas</small></div>
+                    </div>
+                    <p class="estado" id="estado" role="status">Estado: Vacío</p>
+                </div>
+
+                <div class="historial" id="historial" aria-label="Mensajes" aria-live="polite">
+                    <div id="bienvenida" class="bienvenida">
+                        <span class="avatar grande" aria-hidden="true">🐾</span>
+                        <h2>¿En qué puedo orientarte?</h2>
+                        <p>Escribe una pregunta o selecciona una de las cuatro consultas de ejemplo.</p>
+                    </div>
+                </div>
+
+                <div class="acciones">
+                    <div class="sugerencias">
+                        <button type="button" class="sugerencia" data-pregunta="¿Cómo debo cuidar los dientes de mi perro?">Cuidado dental</button>
+                        <button type="button" class="sugerencia" data-pregunta="¿Cuánta agua necesita mi perro?">Hidratación</button>
+                        <button type="button" class="sugerencia" data-pregunta="¿Mi perro necesita ejercicio?">Actividad física</button>
+                        <button type="button" class="sugerencia" data-pregunta="¿Cómo limpio el arenero de mi gato?">Higiene del arenero</button>
+                    </div>
+                    <form id="formulario">
+                        <label for="pregunta">Tu pregunta</label>
+                        <div class="entrada">
+                            <input id="pregunta" type="text" placeholder="Escribe tu consulta..." required maxlength="300" autocomplete="off">
+                            <button class="boton primario" id="enviar" type="submit">Enviar</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <aside class="ayuda">
+                <span class="avatar" aria-hidden="true">✚</span>
+                <h2>¿Necesitas ayuda profesional?</h2>
+                <p>Si tienes dudas sobre la salud de tu mascota, consulta con un médico veterinario.</p>
+                <button class="boton primario" id="contactar" type="button" aria-expanded="false" aria-controls="contacto">Hablar con un veterinario</button>
+                <div id="contacto" class="contacto" hidden>
+                    <p>Contacta directamente a tu clínica habitual o busca una clínica veterinaria y comunícate con ella.</p>
+                    <a href="https://www.google.com/maps/search/cl%C3%ADnica+veterinaria/" target="_blank" rel="noopener noreferrer">Buscar una clínica veterinaria ↗</a>
+                    <small>Esta maqueta no conecta directamente con un veterinario ni gestiona citas.</small>
+                </div>
+                <hr>
+                <h3>Fuentes de orientación</h3>
+                <p>Información consultada de AVMA y ASPCA.</p>
+                <a href="https://avma.org/petdental" target="_blank" rel="noopener noreferrer">AVMA: cuidado dental ↗</a><br>
+                <a href="https://www.aspca.org/pet-care/dog-care/general-dog-care" target="_blank" rel="noopener noreferrer">ASPCA: cuidado de perros ↗</a><br>
+                <a href="https://www.aspca.org/pet-care/cat-care/general-cat-care" target="_blank" rel="noopener noreferrer">ASPCA: cuidado de gatos ↗</a>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>

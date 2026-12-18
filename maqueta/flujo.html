@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flujo de interacción | Huella IA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="barra">
+        <a class="marca" href="index.html"><span class="logo" aria-hidden="true">🐾</span> Huella<span>IA</span></a>
+        <nav aria-label="Navegación principal">
+            <a href="index.html">Asistente</a>
+            <a href="flujo.html" aria-current="page">Flujo de interacción</a>
+        </nav>
+    </header>
+    <main class="contenedor">
+        <section class="encabezado">
+            <div>
+                <h1>Flujo de interacción</h1>
+                <p>Recorrido de una consulta en Huella IA.</p>
+            </div>
+            <a href="index.html" class="boton primario">Probar la maqueta</a>
+        </section>
+        <section class="flujo">
+            <h2>De la pregunta a la orientación</h2>
+            <div class="diagrama">
+                <div class="paso"><strong>Estado vacío</strong><p>El usuario lee el aviso de límites y escribe o selecciona una pregunta.</p></div>
+                <div class="flecha" aria-hidden="true">↓</div>
+                <div class="paso"><strong>Enviar pregunta</strong><p>El asistente busca en su base de conocimiento local.</p></div>
+                <div class="flecha" aria-hidden="true">↓</div>
+                <div class="paso"><strong>Estado cargando</strong><p>Muestra “Consultando información disponible...” y desactiva temporalmente el envío.</p></div>
+                <div class="flecha" aria-hidden="true">↓</div>
+                <div class="paso"><strong>¿Hay información disponible en la maqueta?</strong></div>
+                <div class="flecha" aria-hidden="true">↙ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ↘</div>
+                <div class="ramas">
+                    <div class="paso"><strong>Sí — Estado respuesta</strong><p>Muestra orientación y enlace a su fuente.</p></div>
+                    <div class="paso rama-error"><strong>No — Estado error</strong><p>Reconoce que no puede responder y ofrece intentar otra pregunta.</p></div>
+                </div>
+                <div class="flecha" aria-hidden="true">↓</div>
+                <div class="paso"><strong>Continuar o buscar ayuda humana</strong><p>El usuario puede preguntar nuevamente, iniciar otra conversación o contactar a un médico veterinario.</p></div>
+            </div>
+            <p class="nota">En cualquier estado está disponible el botón “Hablar con un veterinario”, que orienta al usuario para localizar y contactar una clínica por su cuenta.</p>
+        </section>
+    </main>
+</body>
+</html>
